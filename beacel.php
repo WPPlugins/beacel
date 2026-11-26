@@ -3,7 +3,7 @@
  * Plugin Name:       Beacel
  * Plugin URI:        https://beacel.com/docs/install/wordpress
  * Description:       Puts the Beacel AI chat assistant on every page of your website. It answers visitors from your own pages and passes their enquiries to you.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 5.7
  * Requires PHP:      7.4
  * Author:            Beacel
@@ -106,7 +106,7 @@ function beacel_settings_page() {
                     <th scope="row"><label for="beacel_site_key"><?php esc_html_e( 'Site key', 'beacel' ); ?></label></th>
                     <td>
                         <input name="beacel_site_key" id="beacel_site_key" type="text" class="regular-text code" value="<?php echo esc_attr( get_option( 'beacel_site_key', '' ) ); ?>">
-                        <p class="description"><?php esc_html_e( 'In your Beacel dashboard, open Install: the site key is the value of data-beacel in the code line. You can paste the whole line here. Leave it empty to turn the chat off.', 'beacel' ); ?></p>
+                        <p class="description"><?php esc_html_e( 'In your Beacel dashboard, open Widget, then Placement, and copy your site key. You can also paste the whole code line. Leave it empty to turn the chat off.', 'beacel' ); ?></p>
                     </td>
                 </tr>
             </table>
@@ -135,7 +135,7 @@ function beacel_admin_notice() {
     ?>
     <div class="notice notice-warning is-dismissible">
         <p>
-            <?php esc_html_e( 'Beacel is active, but the chat needs your site key. Copy it from your Beacel dashboard (Install).', 'beacel' ); ?>
+            <?php esc_html_e( 'Beacel is active, but the chat needs your site key. Copy it from your Beacel dashboard (Widget, then Placement).', 'beacel' ); ?>
             <a href="<?php echo esc_url( admin_url( 'options-general.php?page=beacel' ) ); ?>"><?php esc_html_e( 'Add it in Settings, Beacel', 'beacel' ); ?></a>
         </p>
     </div>

@@ -4,7 +4,7 @@ Tags: chat, chatbot, ai, leads, live chat
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,7 +25,7 @@ What this plugin does: it adds one script to the public pages of your website, a
 == Installation ==
 
 1. In WordPress, open Plugins, then Add Plugin, search for "Beacel", press Install Now, then Activate.
-2. In your Beacel dashboard, open Install and copy the code line (or just the site key in it).
+2. In your Beacel dashboard, open Widget, then Placement, choose WordPress and copy your site key.
 3. In WordPress, open Settings, then Beacel, paste it and press Save Changes.
 4. Back in your Beacel dashboard, press Check my site.
 
@@ -33,7 +33,7 @@ What this plugin does: it adds one script to the public pages of your website, a
 
 = Where do I find my site key? =
 
-In your Beacel dashboard, open Install. The site key is the value of data-beacel in the code line. You can paste the whole line into Settings, Beacel: the plugin picks the key out of it.
+In your Beacel dashboard, open Widget, then Placement. With WordPress chosen, your site key is shown under the download button. You can also paste the whole code line into Settings, Beacel: the plugin picks the key out of it.
 
 = Does it slow down my website? =
 
@@ -69,6 +69,9 @@ Privacy policy: https://beacel.com/legal/privacy
 4. See the questions your website could not answer, and add the answer (sample data).
 
 == Changelog ==
+
+= 1.1.1 =
+* Says where the site key is in your Beacel dashboard: Widget, then Placement.
 
 = 1.1.0 =
 * First version in the WordPress.org directory: paste your site key in Settings, Beacel.
